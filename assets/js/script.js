@@ -115,3 +115,5 @@ if (githubSection) {
 
 	loadGitHubProjects();
 }
+
+document.querySelector("[data-print-resume]")?.addEventListener("click", () => window.print());
