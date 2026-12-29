@@ -3,25 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abolfazl (Alfi) Rahimzadeh's education, interests, technical skills, projects, and development environment.">
+    <meta name="theme-color" content="#101510">
+    <link rel="icon" href="assets/images/photo_2024-09-09_21-27-34.jpg" type="image/jpeg">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <title>About Me</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>About — Abolfazl “Alfi” Rahimzadeh</title>
 </head>
 <body>
-    <header>
-        <h1>About Me</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+    <div class="site-shell">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="wordmark" href="index.html"><span class="wordmark-mark">A</span> Alfi<span class="wordmark-dot">.</span></a>
+            <div class="nav-links">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link active" href="about.html" aria-current="page">About</a>
+                <a class="nav-link" href="contact.htm">Contact</a>
+            </div>
         </nav>
-    </header>
-    <main>
-        <p>This is the about page where you can share your story.</p>
-    </main>
-    <footer>
-        <p>&copy; 2024 Your Name</p>
-    </footer>
+        <main class="inner-page profile-page">
+            <header class="page-heading">
+                <p class="eyebrow"><span class="eyebrow-line"></span> About · Profile · Interests</p>
+                <h1>Abolfazl Rahimzadeh<br><span class="text-accent">“Alfi”</span></h1>
+                <p class="page-lead">Computer Science Student · Software Developer · Aspiring Machine Learning &amp; Computational Intelligence Researcher</p>
+            </header>
+            <section class="profile-section education-section" aria-labelledby="education-title">
+                <div class="profile-section-heading"><p class="eyebrow">01 / Education</p><h2 id="education-title">Building a strong foundation.</h2></div>
+                <article class="education-card">
+                    <span class="education-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                    <div><h3>B.Sc. Track in Computer Science</h3><p>Islamic Azad University, Tehran West Branch</p></div>
+                    <span class="timeline">Started 2025 <b>·</b> Expected 2029</span>
+                </article>
+            </section>
+
+            <section class="profile-section" aria-labelledby="interests-title">
+                <div class="profile-section-heading"><p class="eyebrow">02 / What I’m exploring</p><h2 id="interests-title">Interests &amp; research direction</h2></div>
+                <ul class="tag-list interest-tags"><li>Systems programming</li><li>C/C++ software development</li><li>Linux development</li><li>Open source</li><li>Developer tooling</li><li>Local AI &amp; LLMs</li><li>AI-assisted development</li><li>Automation</li><li>Soft computing</li><li>Machine learning</li><li>Algorithmic optimization</li><li>Computational mathematics</li></ul>
+            </section>
+
+            <section class="profile-section" aria-labelledby="languages-title">
+                <div class="profile-section-heading"><p class="eyebrow">03 / Programming</p><h2 id="languages-title">Languages</h2></div>
+                <div class="language-grid">
+                    <article class="language-card"><h3>C</h3><span class="level-label">Intermediate</span></article>
+                    <article class="language-card"><h3>C++</h3><span class="level-label">Intermediate</span></article>
+                    <article class="language-card"><h3>Python</h3><span class="level-label">Intermediate</span></article>
+                    <article class="language-card"><h3>Rust</h3><span class="level-label">Beginner</span></article>
+                </div>
+                <p class="profile-note">C# is also part of my stated technical background; a proficiency level was not specified.</p>
+            </section>
+
+            <section class="profile-section" aria-labelledby="skills-title">
+                <div class="profile-section-heading"><p class="eyebrow">04 / Foundations</p><h2 id="skills-title">Technical skills</h2></div>
+                <ul class="tag-list"><li>Object-oriented programming</li><li>Data structures &amp; algorithms</li><li>Debugging</li><li>Problem solving</li><li>Mathematics</li><li>Discrete mathematics</li><li>SQL &amp; database concepts</li><li>TCP/IP &amp; DNS</li><li>CMake</li><li>Make</li><li>Git branching, merging &amp; pull requests</li></ul>
+            </section>
+
+            <section class="profile-section" aria-labelledby="projects-title">
+                <div class="profile-section-heading"><p class="eyebrow">05 / Hands-on learning</p><h2 id="projects-title">Projects &amp; practical experience</h2></div>
+                <p class="profile-note project-disclaimer">These entries reflect the concepts, tools, and experiments described here. Completion and professional outcomes are not implied.</p>
+                <div class="project-grid">
+                    <article class="project-card"><span class="project-type">Concept</span><h3>compile-it</h3><p>A C/C++ command-line compilation and debugging tool concept.</p></article>
+                    <article class="project-card"><span class="project-type">Practice program</span><h3>ArrayChef.cpp</h3><p>Array manipulation exercises including Quick Sort and Binary Search.</p></article>
+                    <article class="project-card"><span class="project-type">Experimentation</span><h3>Wan2GP</h3><p>Exploring a local AI video-generation environment.</p></article>
+                    <article class="project-card"><span class="project-type">Website work</span><h3>Manasabz.com</h3><p>Work with WordPress, WooCommerce, Elementor, and SEO.</p></article>
+                    <article class="project-card"><span class="project-type">Personal environment</span><h3>Arch Linux</h3><p>Configuring a personal Linux development environment.</p></article>
+                    <article class="project-card"><span class="project-type">Experimentation</span><h3>Local AI</h3><p>Running and experimenting with locally hosted language models.</p></article>
+                </div>
+            </section>
+
+            <section class="profile-section" aria-labelledby="environment-title">
+                <div class="profile-section-heading"><p class="eyebrow">06 / Setup</p><h2 id="environment-title">Environment &amp; tools</h2></div>
+                <div class="toolkit-grid">
+                    <article class="toolkit-card"><h3><i class="fa-brands fa-linux" aria-hidden="true"></i> Operating environments</h3><ul class="tag-list"><li>Arch Linux</li><li>Manjaro</li><li>Windows 11</li><li>WSL</li><li>Bash / Shell</li><li>Fish Shell</li><li>GNOME</li><li>Pacman &amp; AUR</li></ul></article>
+                    <article class="toolkit-card"><h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Developer tools</h3><ul class="tag-list"><li>Git &amp; GitHub</li><li>GDB</li><li>Neovim / LazyVim</li><li>Visual Studio Code</li><li>Visual Studio</li><li>CMake</li><li>Make</li></ul></article>
+                    <article class="toolkit-card"><h3><i class="fa-solid fa-microchip" aria-hidden="true"></i> AI tools &amp; technologies</h3><ul class="tag-list"><li>Ollama</li><li>Gemma</li><li>Ministral</li><li>Hugging Face</li><li>Claude Code</li><li>Codex CLI</li><li>OpenCode</li><li>Hermes</li><li>OpenClaw</li></ul></article>
+                </div>
+            </section>
+
+            <section class="profile-section details-grid" aria-label="Additional profile details">
+                <article class="detail-card"><p class="eyebrow">Languages</p><h2>Persian <span>Native</span></h2><h2>English <span>Advanced</span></h2></article>
+                <article class="detail-card"><p class="eyebrow">Hardware</p><h2>ASUS ROG Strix G16</h2><ul><li>Intel Core i9-14900HX</li><li>NVIDIA RTX 4070 Laptop GPU · 8 GB VRAM</li><li>32 GB RAM · NVMe storage</li></ul></article>
+            </section>
+            <div class="profile-contact"><p>Curious about something here?</p><a class="button button-primary" href="contact.htm">Get in touch <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </main>
+        <footer class="site-footer"><span>© 2026 Abolfazl Rahimzadeh</span><a href="mailto:abolfazl@finmail.com">Say hello <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></footer>
+    </div>
 </body>
 </html>
